@@ -10,3 +10,4 @@
     * **Work or School Accounts**
     * **Cloud - Multiple Organizations**
 1. Click **OK** to close the Change Authentication window.
+1. Click **Create**.
