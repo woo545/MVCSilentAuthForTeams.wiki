@@ -1,10 +1,12 @@
 Silent Authentication changes
 
-Add Scripts
-ms-adal-1.017.js
-msteams.sdk-1.6.0.js
+## Add the script files
+To the Scripts folder add the files:
+* ms-adal-1.017.js
+* msteams.sdk-1.6.0.js
 
-Where to source scripts?
+_There may be a more recent version of these files, but they are untested at the time of this writing. _
+
 
 Make sure jquery. version? is installed
 
