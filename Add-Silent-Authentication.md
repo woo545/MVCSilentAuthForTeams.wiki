@@ -11,9 +11,9 @@
 1. Make sure a current version of jquery exists in the **Scripts** folder. (currently 3.5.1 - Nuget should update this)
 
 1. Create a Controller named _Auth_
-   You can use the existing _AccountController _instead. The reason _Auth _is being used is to maintain consistency with the original sample code. To use _Account_, you'll have to replace any calls with _Auth_ to _Account_. 
+   _Auth_ is used in order to maintain consistency with the original sample code. However, you can just as easily use _Account_; you'll have to replace any calls for _Auth_ to _Account_. 
 
-Add Controller
+
 Add Actions
 Add Views
 
