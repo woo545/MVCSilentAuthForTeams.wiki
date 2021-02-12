@@ -14,7 +14,7 @@
    _Auth_ is used in order to maintain consistency with the original sample code. However, you can just as easily use the existing _Account_ Controller; you'll have to replace any calls for _Auth_ to _Account_. 
 
 
-Add Actions
+Add Actions  
 Add Views
 
 Where to source views?
