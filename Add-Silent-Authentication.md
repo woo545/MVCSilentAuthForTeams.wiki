@@ -3,10 +3,10 @@
 1. Add the script files  
    To the Scripts folder add the files:
 
-        * ms-adal-1.017.js
-        * msteams.sdk-1.6.0.js
+   * [ms-adal-1.0.17.js](https://github.com/woo545/MVCSilentAuthForTeams/blob/main/MVCSilentAuthForTeams/Scripts/ms-adal-1.0.17.js)
+   * [msteams.sdk-1.6.0.js](https://github.com/woo545/MVCSilentAuthForTeams/blob/main/MVCSilentAuthForTeams/Scripts/msteams-sdk-1.6.0.js)
 
-      _(There may be a more recent version of these files, but they are untested at the time of this writing.)_
+     _(There may be a more recent version of these files, but they are untested at the time of this writing.)_
 
 1. Make sure a current version of jquery exists in the Scripts folder. (currently 3.5.1)
 
