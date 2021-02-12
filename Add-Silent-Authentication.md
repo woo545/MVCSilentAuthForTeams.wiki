@@ -1,4 +1,4 @@
-# Silent Authentication changes
+## Steps
 
 1. Add the script files  
    To the Scripts folder add the files:
