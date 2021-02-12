@@ -1,14 +1,14 @@
 # Silent Authentication changes
 
-## Add the script files
-**To the Scripts folder add the files:**
+1. Add the script files  
+   To the Scripts folder add the files:
 
-_(There may be a more recent version of these files, but they are untested at the time of this writing.)_
+        * ms-adal-1.017.js
+        * msteams.sdk-1.6.0.js
 
-* ms-adal-1.017.js
-* msteams.sdk-1.6.0.js
+      _(There may be a more recent version of these files, but they are untested at the time of this writing.)_
 
-## Make sure a current version of jquery exists in the Scripts folder. (currently 3.5.1)
+1. Make sure a current version of jquery exists in the Scripts folder. (currently 3.5.1)
 
 ## 
 
