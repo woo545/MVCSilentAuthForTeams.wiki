@@ -8,7 +8,9 @@ _(There may be a more recent version of these files, but they are untested at th
 * ms-adal-1.017.js
 * msteams.sdk-1.6.0.js
 
-Make sure jquery. version? is installed
+## Make sure a current version of jquery exists in the Scripts folder. (currently 3.5.1)
+
+## 
 
 Add Controller
 Add Actions
