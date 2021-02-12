@@ -1,7 +1,7 @@
 # Silent Authentication changes
 
 ## Add the script files
-### To the Scripts folder add the files:
+**To the Scripts folder add the files:**
 
 _(There may be a more recent version of these files, but they are untested at the time of this writing.)_
 
