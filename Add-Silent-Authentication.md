@@ -15,12 +15,45 @@
 
 
 Add Actions  
+
+`using System.Configuration;
+
+ `public ActionResult msteamsSilent()`
+        `{`
+            `LoadViewBags();`
+            `return PartialView();`
+        `}`
+
+        `// GET: Auth`
+        `public ActionResult msteamsSilentStart()`
+        `{`
+            `LoadViewBags();`
+            `return PartialView();`
+        `}`
+        `public ActionResult msteamsSilentEnd()`
+        `{`
+            `LoadViewBags();`
+            `return PartialView();`
+        `}`
+
+        `private void LoadViewBags()`
+        `{`
+            `ViewBag.ClientId = ConfigurationManager.AppSettings["ida:ClientId"];`
+        `}`
+
+
 Add Views
+msteamsSilent
+msteamsSilentEnd
+msteamsSilentStart
 
 Where to source views?
 
 Update Views (Why?)
 Update Routing (Why?)
 Update Account Sign on
+
+Update WebConfig
+    <add key="ida:ClientId" value="«AzureAppId»"/>
 
 Checklist
