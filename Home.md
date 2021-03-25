@@ -7,3 +7,5 @@ Creating an MVC app that can be used as a Teams App requires a different sort of
 1. Update MVC Project to use Silent Authentication
 1. Configure Azure
 1. Create and install Teams Manifest.
+
+https://github.com/blowdart/AspNetSameSiteSamples/blob/master/AspNet472CSharpMVC5/SameSiteCookieManager.cs
